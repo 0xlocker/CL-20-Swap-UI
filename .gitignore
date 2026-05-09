@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+dist/
+build/
+coverage/
+tsconfig.tsbuildinfo
+.turbo/
+cache/
+artifacts/
+
+# Local environment and OS files
+.env
+.env.*
+.env*.local
+!.env.example
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local runtime state
+data/lockers.json
+data/*.tmp
+
+# Deployment state
+.vercel/
