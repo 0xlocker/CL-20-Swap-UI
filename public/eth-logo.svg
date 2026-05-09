@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="ETH">
+  <circle cx="128" cy="128" r="128" fill="#627eea"/>
+  <path fill="#fff" fill-opacity=".62" d="M128 28v74l62 28z"/>
+  <path fill="#fff" d="M128 28 66 130l62-28z"/>
+  <path fill="#fff" fill-opacity=".62" d="M128 178v50l62-87z"/>
+  <path fill="#fff" d="M128 228v-50l-62-37z"/>
+  <path fill="#fff" fill-opacity=".28" d="m128 166 62-36-62-28z"/>
+  <path fill="#fff" fill-opacity=".62" d="m66 130 62 36v-64z"/>
+</svg>
